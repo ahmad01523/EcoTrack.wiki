@@ -25,35 +25,34 @@ Mohammad Khaled
 13. **API Documentation**
 14. **Contact Information**
 
-### Getting Started
+Getting Started
 - **Installation**: Step-by-step guide to setting up the project.
 - **Required Software and Tools**: List of necessary software and tools, like Node.js, Spring Boot, or Django.
 - **Configuration**: Instructions on configuring the environment and databases.
 
-### API Overview
+API Overview
 **End Points**: Each feature has its own endpoints.
 **Request and Response Formats**: We used Json format.
 **Error Handling**: Try & Catch method.
 
-### Project Architecture
+Project Architecture
 **Framework Choice**: We have used Nodejs.
 **Database Design**: We used MongoDB.
 
 
-### Data Collection
+Data Collection
 **Methods of Collection**: Create and Get method 
 **Data Types**: There are three data types which are the import enviroment aspects : Temperature, Humidity and Air Quality
 
 
 
-### Environmental Alerts
+Environmental Alerts
 **Alert Configuration**: Users add or chose their threshold so the API can notify them.
 **Notification System**: When the value of an enviromental dataType exceeds the threshold there's a function that sends a notification to user via his email.
-
-### Community Reporting
+Community Reporting
 **Reporting Mechanism**: User can report any enviromental issue by submitting a report
 
-### Sustainability Score
+Sustainability Score
 **Scoring Criteria**: Uses a score counter saved in the database and it gives 10 points per score.
 
 
