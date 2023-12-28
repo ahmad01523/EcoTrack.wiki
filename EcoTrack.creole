@@ -8,5 +8,6 @@
 * -articles
 * -sensors data
 * -SustainabilityScore
-* and here the api documantaion
+
+ and here the api documantaion
 
