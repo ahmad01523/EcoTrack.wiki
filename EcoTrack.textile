@@ -56,22 +56,21 @@ Sustainability Score
 **Scoring Criteria**: Uses a score counter saved in the database and it gives 10 points per score.
 
 
-### Educational Resources
-**Content Types**: Posted Articles.
+#Educational Resources
+- **Content Types**: Posted Articles.
 
 
 
 
+CRUD Operations
+- **Implementation**: We used curd operations almost in all the features
 
-### CRUD Operations
-**Implementation**: We used curd operations almost in all the features
-
-### API Documentation
-**Tools Used**: We have used Postman for API documentation and you can explore here.
-
+ API Documentation
+- **Tools Used**: We have used Postman for API documentation and you can explore here.
 
 
 
-### Contact Information
-**Team Contacts**: Mentioned in Readme file
+
+Contact Information
+- **Team Contacts**: Mentioned in Readme file
 
